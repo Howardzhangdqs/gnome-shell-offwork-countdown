@@ -1,0 +1,8 @@
+{
+  "name": "offwork-countdown-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint extension.js"
+  }
+}

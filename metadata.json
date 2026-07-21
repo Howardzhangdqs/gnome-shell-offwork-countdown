@@ -1,0 +1,8 @@
+{
+  "uuid": "offwork-countdown@example.com",
+  "name": "下班倒计时",
+  "description": "在顶栏显示距离下班的倒计时与今日已挣金额。周一、周日休息，周二至周六 9:30–18:30；可按日期临时调班。",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "version": 1,
+  "url": ""
+}

@@ -1,0 +1,9 @@
+.work-countdown-label {
+  padding: 0 8px;
+  /* 固定宽度：文本以等宽显示，避免每秒 set_text 导致按钮宽度
+     抖动、进而触发整个中央面板（含 Weather O'Clock 时钟）反复
+     重排而卡在加载状态。宽度取最长可能文本的字符宽度上界。 */
+  font-feature-settings: "tnum";
+  min-width: 19ch;
+  text-align: center;
+}
